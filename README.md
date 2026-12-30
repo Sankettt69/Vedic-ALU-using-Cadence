@@ -135,8 +135,8 @@ Vedic-ALU-using-Cadence/
 ## 🖼️ Screenshots
 
 
-> ![Vedic ALU Simulation](ScreenShots/<Graph>.png)
-> ![Vedic ALU Layout](ScreenShots/<Layout>.png)
+> ![Vedic ALU Simulation](ScreenShots/Graph.png)
+> ![Vedic ALU Layout](ScreenShots/Layout.png)
 
 
 ---
